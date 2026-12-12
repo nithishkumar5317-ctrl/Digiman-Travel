@@ -13,6 +13,7 @@ export default defineConfig({
 
 export default defineConfig(() => {
   return {
+    base: '/digiman/',
     plugins: [
       react(),
       tailwindcss(),
